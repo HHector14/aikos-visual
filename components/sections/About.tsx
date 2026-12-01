@@ -7,7 +7,7 @@ export default function About() {
 
     return (
         <div className="w-full bg-blue-950/50 z-10">
-            <section className="max-w-7xl mx-auto px-8 py-20 flex flex-col justify-center grow text-white">
+            <section id="about" className="scroll-mt-20 max-w-7xl mx-auto px-8 py-20 flex flex-col justify-center grow text-white">
                 
                 <div className="max-w-3xl mb-12">
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-6">
