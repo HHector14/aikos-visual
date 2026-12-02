@@ -8,16 +8,16 @@ import Linknb from "./Linknb";
 
 const contactSubmenu = [
   { title: "Cuentanos tu idea", href: "/" },
-  { title: "Quienes somos", href: "/" },
-  { title: "Preguntas frecuentes", href: "/" },
+  { title: "Quienes somos", href: "/#about" },
+  { title: "Preguntas frecuentes", href: "/#faq" },
 ];
 
 const universeSubmenu = [
-  { title: "Spaces", href: "/" },
-  { title: "Sports", href: "/" },
-  { title: "Studio", href: "/" },
-  { title: "Events", href: "/" },
-  { title: "Brands", href: "/" },
+  { title: "Spaces", href: "/universes/Spaces" },
+  { title: "Sports", href: "/universes/Sports" },
+  { title: "Studio", href: "/universes/Studio" },
+  { title: "Events", href: "/universes/Events" },
+  { title: "Brands", href: "/universes/Brands" },
 ];
 
 export default function Navbar() {
@@ -50,11 +50,11 @@ export default function Navbar() {
           </div>
 
           <div className="hidden md:flex md:items-center space-x-6">
-            <Linknb href="/" title="Spaces" />
-            <Linknb href="/" title="Sports" />
-            <Linknb href="/" title="Studio" />
-            <Linknb href="/" title="Events" />
-            <Linknb href="/" title="Brands" />
+            <Linknb href="/universes/Spaces" title="Spaces" />
+            <Linknb href="/universes/Sports" title="Sports" />
+            <Linknb href="/universes/Studio" title="Studio" />
+            <Linknb href="/universes/Events" title="Events" />
+            <Linknb href="/universes/Brands" title="Brands" />
             {/* Submenú Contáctanos (Desktop) */}
             <div
               className="relative group"

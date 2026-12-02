@@ -7,7 +7,8 @@ export default function About() {
 
     return (
         <div className="w-full bg-blue-950/50 z-10">
-            <section className="max-w-7xl mx-auto px-8 py-20 text-white grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <section id="about" className="scroll-mt-20 max-w-7xl mx-auto px-8 py-20 flex flex-col justify-center grow text-white">
+
                 
                 {/* Columna izquierda en desktop (arriba en móvil) */}
                 <div className="lg:col-span-5 lg:sticky lg:top-24">
