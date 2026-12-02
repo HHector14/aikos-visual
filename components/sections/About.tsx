@@ -8,8 +8,10 @@ export default function About() {
     return (
         <div className="w-full bg-blue-950/50 z-10">
             <section id="about" className="scroll-mt-20 max-w-7xl mx-auto px-8 py-20 flex flex-col justify-center grow text-white">
+
                 
-                <div className="max-w-3xl mb-12">
+                {/* Columna izquierda en desktop (arriba en móvil) */}
+                <div className="lg:col-span-5 lg:sticky lg:top-24">
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-6">
                         La idea es tuya. La mirada es nuestra.
                     </h2>
@@ -18,13 +20,12 @@ export default function About() {
                     </p>
                 </div>
 
-                <hr className="border-blue-900/80 mb-2" />
-
-                <div className="flex flex-col">
+                {/* Columna derecha en desktop (abajo en móvil) */}
+                <div className="lg:col-span-7 flex flex-col border-t border-blue-900/80">
                     {items.map((item, index) => (
                         <div key={index} className="group">
-                            <div className="py-6 flex items-start gap-6 md:gap-12">
-                                <div className="pt-1">
+                            <div className="py-6 flex items-start gap-6 md:gap-10">
+                                <div className="pt-1 shrink-0">
                                     <span className="text-sm md:text-base font-mono text-blue-400/90 tracking-wider">
                                         0{index + 1}
                                     </span>
