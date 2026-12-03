@@ -55,10 +55,10 @@ function UniverseSkeleton() {
 
 // Datos de ejemplo para las carpetas (puedes reemplazarlo con tu futura BD)
 const sampleFolders = [
-  { id: 1, title: "Bosque de Niebla", photosCount: 48, image: "/fondo.jpg" },
-  { id: 2, title: "Costa Selvática", photosCount: 35, image: "/fondo.jpg" },
-  { id: 3, title: "Raíces Milenarias", photosCount: 52, image: "/fondo.jpg" },
-  { id: 4, title: "Fauna Oculta", photosCount: 29, image: "/fondo.jpg" },
+  { id: 1, title: "Bosque de Niebla", photosCount: 48, image: "/fondo.jpeg" },
+  { id: 2, title: "Costa Selvática", photosCount: 35, image: "/fondo.jpeg" },
+  { id: 3, title: "Raíces Milenarias", photosCount: 52, image: "/fondo.jpeg" },
+  { id: 4, title: "Fauna Oculta", photosCount: 29, image: "/fondo.jpeg" },
 ];
 
 // Este componente simulará la llamada a tu Base de Datos (en el futuro aquí harás tu fetch o consulta a Prisma/Supabase/etc.)
@@ -100,7 +100,7 @@ async function UniverseData({ id }: { id: string }) {
           {/* Contenedor relativo con altura definida o aspect ratio para Image fill */}
           <div className="relative w-full h-80 sm:h-120 rounded-2xl overflow-hidden shadow-2xl border border-neutral-800">
             <Image
-              src="/fondo.jpg"
+              src="/fondo.jpeg"
               alt="Fotografía destacada del universo"
               fill
               priority
