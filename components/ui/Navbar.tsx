@@ -16,7 +16,7 @@ const montserrat = Montserrat({
 
 const contactSubmenu = [
   { title: "Cuentanos tu idea", href: "/", action: "idea" },
-  { title: "Quienes somos", href: "/#about" },
+  { title: "Quiénes somos", href: "/#about" },
   { title: "Preguntas frecuentes", href: "/#faq" },
 ];
 
@@ -99,7 +99,7 @@ export default function Navbar() {
               >
                 <button
                   onClick={() => setIsContactOpen(!isContactOpen)}
-                  className="flex items-center gap-1 text-white hover:text-gray-300 transition-colors py-2 text-base font-light focus:outline-none"
+                  className="flex items-center gap-1.5 text-white hover:text-gray-300 border border-white/40 hover:border-white/70 bg-white/10 hover:bg-white/10 rounded-full px-5 py-3 text-xs font-light transition-all duration-300 focus:outline-none"
                 >
                   Contáctanos
                   <ChevronDown
@@ -115,7 +115,7 @@ export default function Navbar() {
                         <button
                           key={item.title}
                           onClick={openIdeaModal}
-                          className="px-4 py-2 text-left hover:bg-white/10 text-sm text-white"
+                          className="px-4 py-2 text-left hover:bg-white/10 text-xs text-white"
                         >
                           {item.title}
                         </button>
@@ -124,7 +124,7 @@ export default function Navbar() {
                           key={item.title}
                           href={item.href}
                           title={item.title}
-                          className="px-4 py-2 hover:bg-white/10 text-sm"
+                          className="px-4 py-2 hover:bg-white/10 text-xs"
                         />
                       ),
                     )}
@@ -171,7 +171,7 @@ export default function Navbar() {
                     href={item.href}
                     title={item.title}
                     setIsOpen={closeAll}
-                    className="text-sm text-gray-300 hover:text-white"
+                    className="text-xs text-gray-300 hover:text-white"
                   />
                 ))}
               </div>
