@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="flex items-center gap-4">
             <Link href="/" >
                 <Image 
-                    src="/oikos.jpeg" 
+                    src="/aikos_evoluciona.svg" 
                     width={48} 
                     height={48} 
                     alt="AIKOS Logo" 

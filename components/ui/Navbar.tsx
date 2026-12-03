@@ -4,7 +4,14 @@ import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, ChevronDown } from "lucide-react";
 import Image from "next/image";
+import { Montserrat } from "next/font/google";
 import Linknb from "./Linknb";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
+});
 
 const contactSubmenu = [
   { title: "Cuentanos tu idea", href: "/" },
@@ -33,28 +40,28 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-transparent transition-all duration-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
-          <div className="flex items-center h-full py-2">
-            <Link href="/" className="relative h-full w-auto flex items-center">
+    <header className={`${montserrat.className} fixed top-0 left-0 w-full z-50 bg-slate-950/40 border-b border-white/10 transition-all duration-300`}>
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-22">
+          <div className="flex items-center h-full">
+            <Link href="/" className="relative w-auto flex items-center">
               <Image
-                src={"/oikos.jpeg"}
+                src={"/aikos_evoluciona.svg"}
                 alt="Logotipo"
                 width={150}
                 height={60}
-                className="h-full w-auto object-contain"
+                className="h-20 w-auto object-contain"
                 priority
               />
             </Link>
           </div>
 
           <div className="hidden md:flex md:items-center space-x-6">
-            <Linknb href="/universes/Spaces" title="Spaces" />
-            <Linknb href="/universes/Sports" title="Sports" />
-            <Linknb href="/universes/Studio" title="Studio" />
-            <Linknb href="/universes/Events" title="Events" />
-            <Linknb href="/universes/Brands" title="Brands" />
+            <Linknb href="/universes/Spaces" title="Spaces" className="text-xs"/>
+            <Linknb href="/universes/Sports" title="Sports" className="text-xs"/>
+            <Linknb href="/universes/Studio" title="Studio" className="text-xs"/>
+            <Linknb href="/universes/Events" title="Events" className="text-xs"/>
+            <Linknb href="/universes/Brands" title="Brands" className="text-xs"/>
             {/* Submenú Contáctanos (Desktop) */}
             <div
               className="relative group"
@@ -63,7 +70,7 @@ export default function Navbar() {
             >
               <button
                 onClick={() => setIsContactOpen(!isContactOpen)}
-                className="flex items-center gap-1 text-white hover:text-gray-300 transition-colors py-2 text-base font-medium focus:outline-none"
+                className="flex items-center gap-1 text-white hover:text-gray-300 text-xs transition-colors py-2 text-base font-light focus:outline-none"
               >
                 Contáctanos
                 <ChevronDown
