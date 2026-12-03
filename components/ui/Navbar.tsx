@@ -55,7 +55,7 @@ export default function Navbar() {
             <div className="flex items-center h-full">
               <Link href="/" className="relative w-auto flex items-center">
                 <Image
-                  src={"/aikos_evoluciona.svg"}
+                  src={"/aikosevoluciona.svg"}
                   alt="Logotipo"
                   width={150}
                   height={60}
