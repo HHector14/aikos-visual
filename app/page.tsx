@@ -1,9 +1,13 @@
-import Image from "next/image";
+import About from "@/components/sections/About";
+import Hero from "@/components/sections/Hero";
+import Universes from "@/components/sections/Universes";
 
 export default function Home() {
   return (
-    <>
-    {/*proyecto limpio*/}
-    </>
+    <main>
+      <Hero/>
+      <Universes/>
+      <About/>
+    </main>
   );
 }
