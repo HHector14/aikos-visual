@@ -16,8 +16,8 @@ const montserrat = Montserrat({
 
 const contactSubmenu = [
   { title: "Cuentanos tu idea", href: "/", action: "idea" },
-  { title: "Quienes somos", href: "/" },
-  { title: "Preguntas frecuentes", href: "/" },
+  { title: "Quienes somos", href: "/#about" },
+  { title: "Preguntas frecuentes", href: "/#faq" },
 ];
 
 const universeSubmenu = [
@@ -50,7 +50,7 @@ export default function Navbar() {
       <header
         className={`${montserrat.className} fixed top-0 left-0 w-full z-50 bg-slate-950/40 border-b border-white/10 transition-all duration-300`}
       >
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-350 mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-22">
             <div className="flex items-center h-full">
               <Link href="/" className="relative w-auto flex items-center">
@@ -99,7 +99,7 @@ export default function Navbar() {
               >
                 <button
                   onClick={() => setIsContactOpen(!isContactOpen)}
-                  className="flex items-center gap-1 text-white hover:text-gray-300 text-xs transition-colors py-2 text-base font-light focus:outline-none"
+                  className="flex items-center gap-1 text-white hover:text-gray-300 transition-colors py-2 text-base font-light focus:outline-none"
                 >
                   Contáctanos
                   <ChevronDown
