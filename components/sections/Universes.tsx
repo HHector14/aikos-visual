@@ -12,7 +12,7 @@ const data: { title: string; subtitle: string; imageSrc: string; number: string;
 
 export default function Universes(){
     return(
-        <section className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5  gap-6 p-6 justify-items-center bg-blue-950  ">
+        <section className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5  gap-6 p-6 justify-items-center bg-blue-950/50">
           {data.map((universe, index) => (
             <UniverseCard
                   key={index}
